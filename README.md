@@ -46,6 +46,7 @@ Este é o meu hub principal. Desenvolvido para apresentar minha evolução técn
 
 * **Destaque:** Interface refinada e centralização de todos os meus trabalhos como desenvolvedor.
 * **Outros projetos:** [Tear de Crônicas](https://teardecronicas.vercel.app) - Plataforma para escritores.
+* **Novos projetos:** Foram adicionados 3 novos projetos ao portfólio: [Rei do Monte](https://reidomonte.vercel.app), [BoxFactory](https://boxfactory1.vercel.app) e [A Maré que Sussurra](https://oiluminado.vercel.app).
 
 ---
 
